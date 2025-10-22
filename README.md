@@ -24,6 +24,18 @@ DimensionScan permite a usuarios estimar dimensiones físicas de objetos (cajas,
 
 ## 🚀 Inicio Rápido
 
+### Opciones de Despliegue
+
+#### 🌐 **Despliegue en Producción con SSL (Easypanel)**
+**👉 [Ver guía completa de Easypanel](./EASYPANEL_DEPLOYMENT.md)** ← RECOMENDADO para producción
+
+- SSL automático con Let's Encrypt
+- Acceso a cámara funcionando (requiere HTTPS)
+- Despliegue con un solo click desde GitHub
+- Monitoreo y logs integrados
+
+#### 💻 **Desarrollo Local**
+
 ### Prerrequisitos
 
 - Docker 24.0+
